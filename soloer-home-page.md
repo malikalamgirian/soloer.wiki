@@ -1,1 +1,1 @@
-Welcome to the soloer wiki!
+Welcome to the soloer wiki.
